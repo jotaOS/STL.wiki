@@ -1,6 +1,6 @@
 # Basic data
 * **Class name:** `iterable_stack`
-* **Short description:** `iterable_stack` implements a LIFO list which is iterable. Why? Does it make any sense? No. I just use it for `window`, a `list` would have been better but harder to code. Might change it at some point. You probably will never need this abstract data type.
+* **Short description:** `iterable_stack` implements a LIFO list which is iterable. Why? Does it make any sense? No. I just use it for `window`, a `list` would have been better but harder to code. Might change it at some point. You will never need this abstract data type.
 * **Has iterator:** yes. Goes from the bottom (first pushed element) to the top. That is, in the opposite way of doing pops.
 
 # Template information
