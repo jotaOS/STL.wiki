@@ -17,7 +17,7 @@
 | `disp_right(size_t idx, size_t count)` | NO | NO | Displaces `count` elements to the right, starting from `idx`. Might overwrite. | _O(n²)_ | _O(n)_ | _O(n)_ |
 | `disp_left(size_t idx, size_t count)` | NO | NO | Displaces `count` elements to the left, starting from `idx`. Might overwrite. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `push_back(T e)` | NO | NO | Appends an element at the end, reallocating if necessary. | _O(n)_ | _O(1)_ | _O(1)_ |
-| `push_back(const vector<T>& other)` | NO | NO | Appends the elements of `other` at the end, reallocating if necessary. | _O(n³)_ | _O(n²)_ | _O(n²)_ |
+| `push_back(const vector<T>& other)` | NO | NO | Appends the elements of `other` at the end, reallocating if necessary. | _O(n²)_ | _O(n²)_ | _O(n)_ |
 | `pop_back()` | NO | NO | Removes the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `back()` | `T&` | NO | Returns the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `back()` | `const T&` | YES | Returns the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
@@ -31,9 +31,9 @@
 | `operator=(vector<T>&& other)` | `vector<T>&` | NO | Move operator. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `operator[](size_t idx)` | `T&` | NO | Returns the element at position idx. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `operator[](size_t idx)` | `const T&` | NO | Returns the element at position idx. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `operator==(const vector<T>& other)` | `bool` | YES | Compares each element individually. Returns at the first mismatch. | _O(n)_ | _O(n)_ | _O(n)_ |
-| `operator!=(const vector<T>& other)` | `bool` | YES | Compares each individual element. Returns at the first mismatch. | _O(n)_ | _O(n)_ | _O(n)_ |
-| `operator+=(const vector<T>& other)` | `vector<T>&` | NO | Equivalent to `push_back(const vector<T>& other)`. | _O(n²)_ | _O(n²)_ | _O(n²)_ |
+| `operator==(const vector<T>& other)` | `bool` | YES | Compares each element individually. Returns at the first mismatch. | _O(n)_ | _O(n)_ | _O(1)_ |
+| `operator!=(const vector<T>& other)` | `bool` | YES | Compares each individual element. Returns at the first mismatch. | _O(n)_ | _O(n)_ | _O(1)_ |
+| `operator+=(const vector<T>& other)` | `vector<T>&` | NO | Equivalent to `push_back(const vector<T>& other)`. | _O(n²)_ | _O(n²)_ | _O(n)_ |
 | `begin()` | `iterator` | NO | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `end` | `iterator` | NO | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `begin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
