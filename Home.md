@@ -1,0 +1,1 @@
+This wiki contains the whole documentation for all abstract datatypes from jotaOS' STL.
