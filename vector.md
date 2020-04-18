@@ -36,9 +36,7 @@
 | `operator+=(const vector<T>& other)` | `vector<T>&` | NO | Equivalent to `push_back(const vector<T>& other)`. | _O(n²)_ | _O(n²)_ | _O(n²)_ |
 | `begin()` | `iterator` | NO | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `end` | `iterator` | NO | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `begin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | 
-_O(1)_ |
-| `end()` | `const_iterator` | YES | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | 
-| `cbegin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | 
-_O(1)_ |
-| `cend()` | `const_iterator` | YES | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | 
+| `begin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
+| `end()` | `const_iterator` | YES | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
+| `cbegin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
+| `cend()` | `const_iterator` | YES | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
