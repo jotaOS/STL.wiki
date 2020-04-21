@@ -39,8 +39,8 @@ This template receives two data types.
 | `insert_left(node n, const T& tag)` | NO | NO | Inserts a new node with tag `tag` at the left of `n`. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `graft_right(node n, bintree<T>& branch)` | NO | NO | Grafts `branch` at the right of `n`. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `insert_right(node n, const T& tag)` | NO | NO | Inserts a new node with tag `tag` at the right of `n`. | _O(n)_ | _O(1)_ | _O(1)_ |
-| `prune_left(node n, bintree<T>& dest)` | NO | NO | Prunes the left branch of `n`, which becomes a null tree, and moves it to `dest`. | _O(n) | _O(1)_ | _O(1)_ |
-| `prune_right(node n, bintree<T>& dest)` | NO | NO | Prunes the right branch of `n`, which becomes a null tree, and moves it to `dest`. | _O(n) | _O(1)_ | _O(1)_ |
+| `prune_left(node n, bintree<T>& dest)` | NO | NO | Prunes the left branch of `n`, which becomes a null tree, and moves it to `dest`. | _O(n)_ | _O(1)_ | _O(1)_ |
+| `prune_right(node n, bintree<T>& dest)` | NO | NO | Prunes the right branch of `n`, which becomes a null tree, and moves it to `dest`. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `assign_subtree(const bintree<T>& tree, node n)` | NO | NO | Replaces `this` with a deep copy of a tree with root `n`. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `operator=(const bintree<T>& other)` | `bintree<T>&` | NO | Deep copy. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `operator==(const bintree<T>& other)` | `bool` | YES | Whether two trees are equivalent. | _O(n)_ | _O(n)_ | _O(n)_ |
