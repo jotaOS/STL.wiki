@@ -1,7 +1,7 @@
 # Basic data
 * **Class name:** `bintree`
 * **Short description:** `bintree` implements a binary tree.
-* **Has iterator:** yes, eight of them. These are: (const_)preorder_iterator, (const_)postorder_iterator, (const_)inorder_iterator, (const_)level_iterator.
+* **Has iterator:** yes, eight of them. These are: `(const_)preorder_iterator`, `(const_)postorder_iterator`, `(const_)inorder_iterator`, `(const_)level_iterator`.
 
 # Template information
 This template receives two data types.
