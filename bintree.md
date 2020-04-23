@@ -35,9 +35,9 @@ This template receives two data types.
 | `size()` | `size_t` | YES | Returns the number of nodes. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `empty()` | `bool` | YES | Whether the tree is empty (has no root). | _O(1)_ | _O(1)_ | _O(1)_ |
 | `clear()` | NO | NO | Destroys all the nodes and leaves it empty. | _O(n)_ | _O(n)_ | _O(n)_ |
-| `graft_left(node n, bintree<T>& branch)` | NO | NO | Grafts `branch` at the left of `n`, a node of the current tree. | _O(n)_ | _O(1)_ | _O(1)_ |
+| `graft_left(node n, bintree<T>& branch)` | NO | NO | Grafts `branch` at the left of `n`, a node of the current tree, leaving `branch` empty. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `insert_left(node n, const T& tag)` | NO | NO | Inserts a new node with tag `tag` at the left of `n`. | _O(n)_ | _O(1)_ | _O(1)_ |
-| `graft_right(node n, bintree<T>& branch)` | NO | NO | Grafts `branch` at the right of `n`. | _O(n)_ | _O(1)_ | _O(1)_ |
+| `graft_right(node n, bintree<T>& branch)` | NO | NO | Grafts `branch` at the right of `n`. Leaves `branch` empty. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `insert_right(node n, const T& tag)` | NO | NO | Inserts a new node with tag `tag` at the right of `n`. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `prune_left(node n, bintree<T>& dest)` | NO | NO | Prunes the left branch of `n`, which becomes a null tree, and moves it to `dest`. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `prune_right(node n, bintree<T>& dest)` | NO | NO | Prunes the right branch of `n`, which becomes a null tree, and moves it to `dest`. | _O(n)_ | _O(1)_ | _O(1)_ |
