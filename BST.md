@@ -15,7 +15,7 @@ This template receives two data types.
 | `empty()` | `bool` | YES | Whether the BST is empty or not. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `clear()` | NO | NO | Destroys all the elements leaving an empty BST. | _O(n)_ | _O(n)_ | _O(1)_ |
 | `insert(const T& e)` | NO | NO | Inserts the element `e`. | _O(n)_ | _O(n)_ | _O(1)_ |
-| `erase(const T& e)` | `bool` | NO | Erases the element `e`. All iterator pointing to it will become invalid. | _O(n)_ | _O(n)_ | _O(1)_ |
+| `erase(const T& e)` | `bool` | NO | Erases the element `e`. All iterators pointing to it will become invalid. | _O(n)_ | _O(n)_ | _O(1)_ |
 | `erase(iterator it)` | `iterator` | NO | Erases the element at `it`, which will become invalid, and returns a new iterator to the next element. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `find(const T& e)` | `iterator` | NO | Returns an iterator pointing to `e`. If it doesn't exist, returns `end()`. | _O(n)_ | _O(n)_ | _O(1)_ |
 | `find(const T& e)` | `const_iterator` | YES | Same as above. | _O(n)_ | _O(n)_ | _O(1)_ |
