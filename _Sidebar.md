@@ -13,6 +13,7 @@
 ## Trees
 * [`bintree`](https://github.com/jotaOS/STL/wiki/bintree)
 * [`BST`](https://github.com/jotaOS/STL/wiki/BST)
+* [`AVL`](https://github.com/jotaOS/STL/wiki/AVL)
 
 ***
 ## Associative containers
