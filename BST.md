@@ -7,6 +7,7 @@
 This template receives two data types.
 - `T` is the data type of the tags (values).
 - `_node` is the node implementation. It's set by default to `_regular_bintree_node<T>`, which is what's commonly used. Some uses, such as AVL or Red-Black, requires their own node type, so `BST` gives the option to manage them accordingly.
+- `Compare` is the functor for comparisons. Defaults to `less<T>`.
 
 # Methods
 | Name | Returns | Const | Description | Efficiency (worst case) | Efficiency (mid case) | Efficiency (best case) |
