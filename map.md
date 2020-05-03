@@ -19,4 +19,4 @@
 | `erase(iterator it)` | `iterator` | NO | Erases the pair at `it`, which will become invalid, and returns a new iterator to the next pair. | _O(log n)_ | _O(log n)_ | _O(1)_ |
 | `find(const pair<T, Q>& e)` | `iterator` | NO | Returns an iterator pointing to `e`. If it doesn't exist, returns `end()`. | _O(log n)_ | _O(log n)_ | _O(1)_ |
 | `find(const pair<T, Q>& e)` | `const_iterator` | YES | Same as above. | _O(log n)_ | _O(log n)_ | _O(1)_ |
-| `operator[](const T& t)` | `Q&` | NO | Returns a reference to the value of the key t. If it doesn't exist, inserts it with the default value of Q, and returns a valid reference to it.| _O(log n)_ | _O(log n)_ | _O(1)_ |
+| `operator[](const T& t)` | `Q&` | NO | Returns a reference to the value of the key `t`. If it doesn't exist, inserts it with the default value of `Q`, and returns a valid reference to it.| _O(log n)_ | _O(log n)_ | _O(1)_ |
