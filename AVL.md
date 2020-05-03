@@ -4,7 +4,8 @@
 * **Has iterator:** yes, from the smallest value to the greatest.
 
 # Template information
-This template receives one data type, `T`, which is the data type of the elements.
+- `T` is the data type of the elements.
+- `Compare` is the functor for comparisons. Defaults to `less<T>`.
 
 # Methods
 | Name | Returns | Const | Description | Efficiency (worst case) | Efficiency (mid case) | Efficiency (best case) |
