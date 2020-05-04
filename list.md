@@ -25,9 +25,3 @@
 | `operator=(list<T>&& other)` | `list<T>&` | NO | Move operator. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `operator==(const list<T>& other)` | `bool` | YES | Compares each element individually. Returns at the first mismatch. | _O(n)_ | _O(n)_ | _O(1)_ |
 | `operator!=(const list<T>& other)` | `bool` | YES | Compares each individual element. Returns at the first mismatch. | _O(n)_ | _O(n)_ | _O(1)_ |
-| `begin()` | `iterator` | NO | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `end` | `iterator` | NO | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `begin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `end()` | `const_iterator` | YES | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `cbegin()` | `const_iterator` | YES | Returns an `iterator` pointing to the first element. | _O(1)_ | _O(1)_ | _O(1)_ |
-| `cend()` | `const_iterator` | YES | Returns an `iterator` pointing past the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
