@@ -28,4 +28,5 @@
 
 ***
 ## Technically non-STL
+* [`string`](https://github.com/jotaOS/STL/wiki/string)
 * [`bitmap`](https://github.com/jotaOS/STL/wiki/bitmap)
