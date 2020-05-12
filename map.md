@@ -6,7 +6,7 @@
 # Template information
 - `T` is the data type of the key.
 - `Q` is the data type of the values.
-- `Compare` is the functor for comparisons. Defaults to `less<T>`.
+- `Compare` is the functor for comparisons. Defaults to `less<pair<T, Q>>`.
 
 # Methods
 | Name | Returns | Const | Description | Efficiency (worst case) | Efficiency (mid case) | Efficiency (best case) |
