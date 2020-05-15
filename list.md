@@ -14,6 +14,7 @@
 | `list(list<T>&& other)` | N/A | NO | Moves a `list` to the created object, leaving the other one unusable. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `~list` | N/A | NO | Destructor. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `size()` | `size_t` | YES | Returns the number of inserted elements. | _O(1)_ | _O(1)_ | _O(1)_ |
+| `empty()` | `bool` | YES | Whether the list is empty or not. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `push_back(T e)` | NO | NO | Appends an element at the end. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `back()` | `T&` | NO | Returns the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `back()` | `const T&` | YES | Returns the last element. | _O(1)_ | _O(1)_ | _O(1)_ |
