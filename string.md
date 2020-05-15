@@ -16,7 +16,9 @@ String inherits from `vector<char>`. Telling this breaks encapsulation, I don't 
 | `append(const string& other)` | NO | NO | Appends a string at the end of this one. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `appendb(const string& other)` | NO | NO | Appends a string at the beginning of this one. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `operator=(const char* other)` | `string&` | NO | I think you can tell. | _O(n)_ | _O(n)_ | _O(n)_ |
+| `operator+(const string& other)` | `string` | YES | Concatenates two strings. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `operator+=(const string& other)` | `string&` | NO | Same behavior as `append`. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `operator+=(char c)` | `string&` | NO | Appends a character at the end. | _O(n)_ | _O(1)_ | _O(1)_ |
 | `split(char c)` | `list<string>` | YES | Splits a string using `c` as delimiter. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `operator<(const string& other)` | `bool` | YES | Lexicographical order. | _O(n)_ | _O(n)_ | _O(1)_ |
+| `operator>(const string& otehr)` | `bool` | YES | Lexicographical order. | _O(n)_ | _O(n)_ | _O(1)_ |
