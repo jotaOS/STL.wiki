@@ -16,6 +16,7 @@ This abstract data type has no use in jotaOS at the time of writing this. Theref
 | `dlist(dlist<T>&& other)` | N/A | NO | Moves a `dlist` to the created object, leaving the other one unusable. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `~dlist` | N/A | NO | Destructor. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `size()` | `size_t` | YES | Returns the number of inserted elements. | _O(1)_ | _O(1)_ | _O(1)_ |
+| `empty()` | `bool` | YES | Whether the list is empty or not. | _O(1)_ | _O(1)_ | _O(1)_ |
 | `clear()` | NO | NO | Clears the list, leaving it a zero elements. | _O(n)_ | _O(n)_ | _O(n)_ |
 | `insert(iterator it, T e)` | `iterator` | NO | Inserts the element `e` at `it`. If `it` is `end()`, it pushes back. If it is `begin()`, it pushes front. Otherwise, `it` will be the next of `e`. Returns an iterator to the inserted element. |
 | `remove(iterator it)` | `iterator` | NO | Removes the element at `it`. Returns an iterator to the next element, and the passed as parameter becomes unusable. |
