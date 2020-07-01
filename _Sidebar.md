@@ -25,6 +25,7 @@
 ## Others
 * [`pair`](https://github.com/jotaOS/STL/wiki/pair)
 * [`window`](https://github.com/jotaOS/STL/wiki/window)
+* [`AllocationVector`](https://github.com/jotaOS/STL/wiki/AllocationVector)
 
 ***
 ## Technically non-STL
