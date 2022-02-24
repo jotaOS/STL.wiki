@@ -6,7 +6,6 @@
 ***
 ## Container adaptors
 * [`stack`](https://github.com/jotaOS/STL/wiki/stack)
-* [`iterable_stack`](https://github.com/jotaOS/STL/wiki/iterable_stack)
 * [`queue`](https://github.com/jotaOS/STL/wiki/queue)
 
 ***
@@ -24,8 +23,6 @@
 ***
 ## Others
 * [`pair`](https://github.com/jotaOS/STL/wiki/pair)
-* [`window`](https://github.com/jotaOS/STL/wiki/window)
-* [`AllocationVector`](https://github.com/jotaOS/STL/wiki/AllocationVector)
 
 ***
 ## Technically non-STL
