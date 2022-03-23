@@ -9,4 +9,4 @@
 # Information
 A pair consists in a default constructor, and a `pair(const T& t, const Q& q)`, which creates the pair _(t, q)_. The objects can be accessed and modified without methods: `f` for _first_, `s` for _second_.
 
-`operator<(const pair& other)` is implemented, which is equivalent to `f < other.f`.
+Operators `<` and `==` are implemented. **They only check `f`**.
